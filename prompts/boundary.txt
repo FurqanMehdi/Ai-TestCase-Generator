@@ -1,0 +1,30 @@
+Generate Boundary Value Test Cases.
+
+Cover only applicable fields.
+
+Include:
+
+- Empty
+- Null
+- Zero
+- Minimum Length
+- Maximum Length
+- One Less Than Minimum
+- One More Than Maximum
+- Large Input
+- Long Strings
+- Numeric Limits
+- Decimal Limits
+- Future Dates
+- Past Dates
+- Leap Year
+- Date Limits
+- Time Limits
+
+Generate approximately 10-15 test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | Field | Boundary Condition | Test Steps | Expected Result |

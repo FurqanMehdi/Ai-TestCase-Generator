@@ -1,0 +1,32 @@
+Generate Manual Validation Test Cases.
+
+Cover only detected input fields.
+
+Include:
+
+- Required Fields
+- Empty Fields
+- Null Values
+- Invalid Formats
+- Invalid Email
+- Invalid Phone Number
+- Minimum Length
+- Maximum Length
+- Special Characters
+- Spaces Only
+- Leading Spaces
+- Trailing Spaces
+- Numbers
+- Duplicate Values
+- Copy/Paste
+- SQL Keywords
+- XSS Input
+- Unicode Characters
+
+Generate approximately 15-20 test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | Field | Validation | Test Steps | Expected Result | Priority |

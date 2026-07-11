@@ -1,0 +1,29 @@
+Generate Manual Security Test Cases.
+
+Cover only relevant detected features.
+
+Include:
+
+- SQL Injection
+- Cross Site Scripting (XSS)
+- Authentication
+- Authorization
+- Session Timeout
+- Session Expiry
+- Session Hijacking
+- Direct URL Access
+- Broken Access Control
+- CSRF
+- Input Sanitization
+- Sensitive Data Exposure
+- IDOR
+- Brute Force Login
+- Rate Limiting
+
+Generate approximately 10-15 test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | Scenario | Test Steps | Expected Result | Severity |

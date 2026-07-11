@@ -1,0 +1,145 @@
+{
+  "title": "Tuition Highway V2",
+  "url": "https://th-crm.thdev4-2.workers.dev/crm/demos",
+  "pageName": "demos",
+  "features": {
+    "hasSearch": true,
+    "hasTable": false,
+    "hasPagination": false,
+    "hasTabs": false,
+    "hasCards": true,
+    "hasForms": true,
+    "hasDropdowns": true,
+    "buttonCount": 67,
+    "formCount": 4,
+    "dropdownCount": 2,
+    "tableCount": 0,
+    "tabCount": 0,
+    "cardCount": 5
+  },
+  "buttons": [
+    "New Lead",
+    "Schedule Demo",
+    "Simple list",
+    "All\n39",
+    "Needs action\n9",
+    "Scheduled\n0",
+    "Parent confirmed\n24",
+    "Completed\n18",
+    "Rescheduled\n1",
+    "No-show\n0",
+    "Cancelled\n5",
+    "All 6",
+    "Scheduled 4",
+    "Completed 1",
+    "Cancelled 1",
+    "Open",
+    "Reschedule",
+    "Complete",
+    "Cancel",
+    "Show 3 more group demos",
+    "Test 2 → Testing\nMaths\n·\nGrade Year 9\nDemo / Quote\nPending Confirm",
+    "View details",
+    "Join",
+    "Confirm parent",
+    "Assign Teacher",
+    "Mark Done",
+    "Faisal → Alina\nPhysics\n·\nGrade 9\nDemo / Quote\nConfirmed",
+    "Saleem → Sarah\nMaths\n·\nGrade Year 10\nNew Lead\nPending Confirm",
+    "Khalid → Rayyan\nEnglish\n·\nGrade 9\nDemo / Quote\nPending Confirm",
+    "Faisal → Alina\nPhysics\n·\nGrade 9\nDemo / Quote\nCancelled",
+    "Record outcome",
+    "Steve → Harry\nPhysics\n·\nGrade Year 9\nNew Lead\nConfirmed",
+    "Muneeb → Ali\nPhysics\n·\nGrade 9\nDemo / Quote\nRescheduled",
+    "Kamran → Arsal\nMaths\n·\nGrade Year 7\nDemo / Quote\nConfirmed",
+    "Omar → Yusuf\nMaths\n·\nGrade 9\nDemo / Quote\nPending Confirm",
+    "Steve → Harry\nMaths\n·\nGrade Year 9\nNew Lead\nCompleted",
+    "Open recap",
+    "QA Parent Meta → Aira\nEnglish\n·\nGrade Grade 8\nEnrolled\nCompleted",
+    "Test 2 → Testing\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Riaz → Ahmed\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Hameed → Ali\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Usman → Tariq\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Mohsin → Basit\nMaths\n·\nGrade Year 9\nDemo / Quote\nPending Confirm",
+    "Dawood → Saif\nMaths\n·\nGrade 9\nDemo / Quote\nConfirmed",
+    "Haris → Ali\nMaths\n·\nGrade 9\nDemo / Quote\nCompleted",
+    "Kabeer → Ahmed\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Umair → Ali\nMaths\n·\nGrade 9\nDemo / Quote\nPending Confirm",
+    "Tahir → Ayaan\nMaths\n·\nGrade Year 9\nDemo / Quote\nPending Confirm",
+    "Fahad → Haseeb\nMaths\n·\nGrade 9\nDemo / Quote\nPending Confirm",
+    "Test → test\nMaths\n·\nGrade Year 9\nDemo / Quote\nPending Confirm",
+    "Yasir → Ali\nEnglish\n·\nGrade Year 9\nDemo / Quote\nCancelled",
+    "QA Parent Meta → Student not provided\nSubject not provided\n·\nGrade Not provided\nDemo / Quote\nCompleted",
+    "Ahmed → Ali\nMaths\n·\nGrade Year 9\nEnrolled\nCompleted",
+    "Smith → David\nEnglish\n·\nGrade Not provided\nEnrolled\nCompleted",
+    "kk → ii\nMaths\n·\nGrade 9\nDemo / Quote\nCompleted",
+    "Robert → David\nMaths\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Haris Khan → Jamal Musiala\nMaths\n·\nGrade Year 10\nDemo / Quote\nCancelled",
+    "Mrs Ahmed → Amna\nEnglish\n·\nGrade Year 9\nDemo / Quote\nCompleted",
+    "Sameer → Dua\nMaths\n·\nGrade Year 6\nDemo / Quote\nConfirmed",
+    "Kashif → Ayat\nMaths\n·\nGrade Not provided\nDemo / Quote\nConfirmed",
+    "Zahid → Waqas\nMaths\n·\nGrade Year 4\nPost Demo\nCompleted",
+    "Muhammad → Musab\nMaths\n·\nGrade Year 10\nEnrolled\nCompleted",
+    "Khalid → Osama\nMaths\n·\nGrade Year 3\nEnrolled\nCompleted",
+    "Abdul Waheed → Muhammad Taha\nMaths\n·\nGrade Year 11\nDemo / Quote\nCancelled",
+    "Abdul Waheed → Muhammad Taha\nMaths\n·\nGrade Year 11\nDemo / Quote\nCompleted",
+    "Remind",
+    "Call"
+  ],
+  "searchFields": [
+    "Search leads, parents, phone..."
+  ],
+  "tableHeaders": [],
+  "tabs": [],
+  "cards": [
+    "New Lead",
+    "Saleem → Sarah\nMaths\n·\nGrade Year 10\nNew Lead\nPending Confirm",
+    "Steve → Harry\nPhysics\n·\nGrade Year 9\nNew Lead\nConfirmed",
+    "Steve → Harry\nMaths\n·\nGrade Year 9\nNew Lead\nCompleted",
+    "Call"
+  ],
+  "forms": [
+    {
+      "type": "text",
+      "placeholder": "Search leads, parents, phone...",
+      "required": false
+    },
+    {
+      "type": "text",
+      "placeholder": "Parent, student, or phone",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    }
+  ],
+  "dropdowns": [
+    {
+      "optionCount": 6,
+      "options": [
+        "Today",
+        "This week",
+        "This month",
+        "This year",
+        "Custom range",
+        "All time"
+      ]
+    },
+    {
+      "optionCount": 4,
+      "options": [
+        "Newest first",
+        "Oldest first",
+        "Needs action first",
+        "Demo time soonest"
+      ]
+    }
+  ]
+}

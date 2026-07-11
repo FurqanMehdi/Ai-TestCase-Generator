@@ -1,0 +1,27 @@
+Generate comprehensive Functional Manual Test Cases.
+
+Cover only detected features.
+
+Include:
+
+- Page Navigation
+- CRUD Operations
+- Search
+- Filters
+- Sorting
+- Forms
+- Buttons
+- Tables
+- Pagination
+- Tabs
+- Business Workflow
+- Success Scenarios
+- Error Handling
+
+Generate approximately 25-30 meaningful test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | Module | Scenario | Preconditions | Test Steps | Expected Result | Priority |

@@ -1,0 +1,31 @@
+Generate Manual Accessibility Test Cases.
+
+Follow WCAG 2.1 AA guidelines.
+
+Cover only detected components.
+
+Include:
+
+- Keyboard Navigation
+- Tab Order
+- Focus Indicators
+- Screen Reader Support
+- ARIA Labels
+- Form Labels
+- Placeholder Readability
+- Error Message Accessibility
+- Color Contrast
+- Alt Text
+- Zoom at 200%
+- Responsive Accessibility
+- Skip Navigation
+- Accessible Buttons
+- Accessible Tables
+
+Generate approximately 10-15 test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | Component | Scenario | Expected Result | WCAG Reference |

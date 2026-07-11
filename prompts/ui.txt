@@ -1,0 +1,32 @@
+Generate Manual UI Test Cases.
+
+Cover detected UI components.
+
+Include:
+
+- Alignment
+- Font
+- Colors
+- Spacing
+- Responsive Layout
+- Buttons
+- Icons
+- Labels
+- Placeholders
+- Tables
+- Pagination
+- Dropdown Alignment
+- Hover Effects
+- Disabled State
+- Loading State
+- Empty State
+- Error State
+- Consistency
+
+Generate approximately 15 test cases.
+
+Return a Markdown table.
+
+Columns:
+
+| Test Case ID | UI Component | Scenario | Expected Result | Priority |

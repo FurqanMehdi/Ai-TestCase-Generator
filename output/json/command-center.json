@@ -1,0 +1,39 @@
+{
+  "title": "Tuition Highway V2",
+  "url": "https://th-crm.thdev4-2.workers.dev/crm/command-center",
+  "pageName": "command-center",
+  "features": {
+    "hasSearch": true,
+    "hasTable": false,
+    "hasPagination": false,
+    "hasTabs": false,
+    "hasCards": true,
+    "hasForms": true,
+    "hasDropdowns": false,
+    "buttonCount": 1,
+    "formCount": 1,
+    "dropdownCount": 0,
+    "tableCount": 0,
+    "tabCount": 0,
+    "cardCount": 1
+  },
+  "buttons": [
+    "New Lead"
+  ],
+  "searchFields": [
+    "Search leads, parents, phone..."
+  ],
+  "tableHeaders": [],
+  "tabs": [],
+  "cards": [
+    "New Lead"
+  ],
+  "forms": [
+    {
+      "type": "text",
+      "placeholder": "Search leads, parents, phone...",
+      "required": false
+    }
+  ],
+  "dropdowns": []
+}

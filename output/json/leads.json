@@ -1,0 +1,219 @@
+{
+  "title": "Tuition Highway V2",
+  "url": "https://th-crm.thdev4-2.workers.dev/crm/leads",
+  "pageName": "leads",
+  "features": {
+    "hasSearch": true,
+    "hasTable": true,
+    "hasPagination": true,
+    "hasTabs": false,
+    "hasCards": true,
+    "hasForms": true,
+    "hasDropdowns": true,
+    "buttonCount": 15,
+    "formCount": 28,
+    "dropdownCount": 1,
+    "tableCount": 1,
+    "tabCount": 0,
+    "cardCount": 9
+  },
+  "buttons": [
+    "New Lead",
+    "Add Lead",
+    "All\n160",
+    "Groups\n13",
+    "New Lead\n49",
+    "Call Due\n17",
+    "On Track\n90",
+    "Stale\n0",
+    "Review\n2",
+    "Duplicate\n4",
+    "Unassigned\n3",
+    "Waiting Shift\n0",
+    "Converted\n21",
+    "Lost\n23",
+    "Open group"
+  ],
+  "searchFields": [
+    "Search leads, parents, phone...",
+    "Search leads..."
+  ],
+  "tableHeaders": [
+    "Parent / Student",
+    "Subject",
+    "Stage",
+    "Rep",
+    "Source",
+    "Country",
+    "Last Activity",
+    "Next Action",
+    "Age",
+    "SLA",
+    "Actions"
+  ],
+  "tabs": [],
+  "cards": [
+    "New Lead",
+    "Add Lead",
+    "New Lead\n49",
+    "Call Due\n17",
+    "On Track\n90",
+    "Review\n2",
+    "Duplicate\n4",
+    "Converted\n21",
+    "Lost\n23"
+  ],
+  "forms": [
+    {
+      "type": "text",
+      "placeholder": "Search leads, parents, phone...",
+      "required": false
+    },
+    {
+      "type": "text",
+      "placeholder": "Search leads...",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "placeholder": "",
+      "required": false
+    }
+  ],
+  "dropdowns": [
+    {
+      "optionCount": 4,
+      "options": [
+        "10",
+        "25",
+        "50",
+        "100"
+      ]
+    }
+  ]
+}
